@@ -3,13 +3,13 @@
   "version_check_interval": 300,
   "scripts": {
     "hydra_core": {
-      "version": "2.2.0",
-      "min_version": "2.0.0",
+      "version": "1.0.0",
+      "min_version": "1.0.0",
       "update_url": "",
       "changelog": "Sistema de versionamento integrado com a API"
     },
     "hydra_fly": {
-      "version": "1.5.0",
+      "version": "1.0.0",
       "min_version": "1.0.0",
       "update_url": "",
       "changelog": ""
