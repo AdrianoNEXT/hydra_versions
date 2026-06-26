@@ -1,5 +1,5 @@
 {
-  "api_url": "https://hydraauth.squareweb.app/api",
+  "api_url": "https://hydra.nextdevs.cloud/api",
   "version_check_interval": 300,
   "scripts": {
     "hydra_core": {
