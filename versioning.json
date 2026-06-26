@@ -13,6 +13,12 @@
       "min_version": "1.0.0",
       "update_url": "",
       "changelog": ""
+    },
+    "hydra_lights": {
+      "version": "1.0.0",
+      "min_version": "1.0.0",
+      "update_url": "",
+      "changelog": ""
     }
   }
 }
